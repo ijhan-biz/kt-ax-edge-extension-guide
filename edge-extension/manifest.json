@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "KT IQ Unified Entry Point (AX CoE Pilot)",
+  "version": "1.4.0",
+  "description": "사내 업무 웹사이트의 탭 주소만 보고 Agent 365에 등록·승인된 에이전트를 Edge 사이드패널에 연결하는 공통 확장 프로그램 (웹 본문 미판독 · 페이지에 스크립트를 넣지 않음)",
+  "permissions": [
+    "sidePanel",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "KT IQ 사이드패널 열기"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
